@@ -20,8 +20,8 @@ function ADVR.onFoodEaten(food)
 	local enemySearchDistance = 15
 	
 	local foundEnemies = game.GetEnemiesInRadius(enemySearchDistance, player.transform.position)
-	for i = 0, #foundEnemies - 1 do
-		local enemy = foundEnemies[i]
+	for i = 1, #foundEnemies do
+		local enemy = foundEnemies[i].GetComponent_EnemyBase_()
 		enemy.applyEffect(damageType.FIRE, player.PrimaryDamage.GetValueFloat() * 3)
 	end
 end
