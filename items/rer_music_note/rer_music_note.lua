@@ -14,7 +14,7 @@ function ADVR.onPickup()
 end
 
 function ADVR.onAfterBossAreaGenerated()
-    if helperMethods.IsValidWithLuck(.05, .45, .2) then
+    if helperMethods.IsValidWithLuck(.05, .8, .2) then
         game.SpawnObjectNetwork(objects.COMPANION_WISP_INVINCIBLE, player.transform.position)
     end
 end
