@@ -4,11 +4,10 @@ achievement_biblical_masks_name;Biblical Masks
 achievement_dungeoniers_relics_desc;Discover every floor related relic from RELICSGALORE
 achievement_dungeoniers_relics_name;Dungeoniers Relics
 achievement_relic_hunter_desc;Discover every item from RELICSGALORE
-achievement_relic_hunter_name;Relic Hunter
-relic_rer_hud_name;HUD
-relic_rer_hud_desc;Each enemy in the room increases your damage slightly
-relic_rer_kodb_flyer_name;KODB Flyer
-relic_rer_kodb_flyer_desc;Picking up relics will reward you with coins
+achievement_relic_hunter_name;Relic Hunterrelic_rer_HUD_name;HUD
+relic_rer_HUD_desc;Each enemy in the room increases your damage slightly
+relic_rer_KODB_flyer_name;KODB Flyer
+relic_rer_KODB_flyer_desc;Picking up relics will reward you with coins
 relic_rer_acceptance_letter_name;Acceptance Letter
 relic_rer_acceptance_letter_desc;Chance to gain or lose a heart container
 relic_rer_anglers_mark_name;Anglers Mark
@@ -23,18 +22,22 @@ relic_rer_axe_head_name;Axe Head
 relic_rer_axe_head_desc;Halves your heart containers but gives coins and keys accordingly
 relic_rer_bamboo_boomerang_name;Bamboo Boomerang
 relic_rer_bamboo_boomerang_desc;Ranged hits will knockback enemies
-relic_rer_fun_beachball_name;Fun Beachball
-relic_rer_fun_beachball_desc;Being under an orbs effect will boost stats temporarily
+relic_rer_beachball_name;Fun Beachball
+relic_rer_beachball_desc;Being under an orbs effect will boost stats temporarily
+relic_rer_binding_heart_name:Binding Heart
+relic_rer_binding_heart_desc;Gain 3 heart containers but your stats are locked as they are now
 relic_rer_bell_name;BELL
 relic_rer_bell_desc;Gain coins when you succesfully evade a hit
+relic_rer_binding_heart_name;Binding Heart
+relic_rer_binding_heart_desc;Gain 2 heart containers but your stats are locked as they are now
 relic_rer_biofreeze_name;Biofreeze
 relic_rer_biofreeze_desc;Critical hits have a chance to freeze enemies for a few seconds
 relic_rer_blue_ball_name;Blue Ball
 relic_rer_blue_ball_desc;Each room you complete without taking damage gives you Keys
 relic_rer_blue_oil_name;Blue Oil
 relic_rer_blue_oil_desc;Increases the chance to find food, but higher tier food no longer spawns
-relic_rer_bombegranate_name;Bombegranate
-relic_rer_bombegranate_desc;Eating food causes an explosion
+relic_rer_bombegranet_name;Bombegranate
+relic_rer_bombegranet_desc;Eating food causes an explosion
 relic_rer_broken_arrow_name;Broken Arrow
 relic_rer_broken_arrow_desc;Increases ranged damage but decreases melee damage
 relic_rer_broken_sword_name;Broken Sword
@@ -47,38 +50,38 @@ relic_rer_burnt_charcoal_name;Burnt Charcoal
 relic_rer_burnt_charcoal_desc;Having a mark equipped gives increased damage
 relic_rer_butchers_knife_name;Butchers Knife
 relic_rer_butchers_knife_desc;All of your future bone related relics increase your melee damage by 2
-relic_rer_blue_card_name;Blue Card
-relic_rer_blue_card_desc;Increases Speed
-relic_rer_booster_box_name;Booster Box
-relic_rer_booster_box_desc;Gives 5 buffing cards
-relic_rer_booster_pack_name;Booster Pack
-relic_rer_booster_pack_desc;Gives two buffing cards
-relic_rer_clarence_card_name;Clarence Card
-relic_rer_clarence_card_desc;Increases multiple random stats
-relic_rer_crossbow_card_name;Crossbow Card
-relic_rer_crossbow_card_desc;Increases Ranged Damage
-relic_rer_flail_card_name;Flail Card
-relic_rer_flail_card_desc;Increases Knockback
-relic_rer_gold_pot_card_name;Gold pot Card
-relic_rer_gold_pot_card_desc;Increases high tier loot chance
-relic_rer_golden_slime_card_name;Golden Slime Card
-relic_rer_golden_slime_card_desc;Increases Golden Slime Chance
-relic_rer_green_card_name;Green Card
-relic_rer_green_card_desc;Increases Luck
-relic_rer_orange_card_name;Orange Card
-relic_rer_orange_card_desc;Increases Evasion
-relic_rer_pot_card_name;Pot Card
-relic_rer_pot_card_desc;Gives Cash And Keys
-relic_rer_red_card_name;Red Card
-relic_rer_red_card_desc;Increases health
-relic_rer_sword_card_name;Sword Card
-relic_rer_sword_card_desc;Increases Melee Damage
-relic_rer_tome_card_name;Tome Card
-relic_rer_tome_card_desc;Increases Critical Chance
-relic_rer_violet_card_name;Violet Card
-relic_rer_violet_card_desc;Increases Discount
-relic_rer_yellow_card_name;Yellow Card
-relic_rer_yellow_card_desc;Increases Coins
+relic_rer_card_blue_name;Blue Card
+relic_rer_card_blue_desc;Increases Speed
+relic_rer_card_booster_box_name;Booster Box
+relic_rer_card_booster_box_desc;Gives 5 buffing cards
+relic_rer_card_booster_pack_name;Booster Pack
+relic_rer_card_booster_pack_desc;Gives two buffing cards
+relic_rer_card_clarence_name;Clarence Card
+relic_rer_card_clarence_desc;Increases multiple random stats
+relic_rer_card_crossbow_name;Crossbow Card
+relic_rer_card_crossbow_desc;Increases Ranged Damage
+relic_rer_card_flail_name;Flail Card
+relic_rer_card_flail_desc;Increases Knockback
+relic_rer_card_gold_pot_name;Gold pot Card
+relic_rer_card_gold_pot_desc;Increases high tier loot chance
+relic_rer_card_golden_slime_name;Golden Slime Card
+relic_rer_card_golden_slime_desc;Increases Golden Slime Chance
+relic_rer_card_green_name;Green Card
+relic_rer_card_green_desc;Increases Luck
+relic_rer_card_orange_name;Orange Card
+relic_rer_card_orange_desc;Increases Evasion
+relic_rer_card_pot_name;Pot Card
+relic_rer_card_pot_desc;Gives Cash And Keys
+relic_rer_card_red_name;Red Card
+relic_rer_card_red_desc;Increases health
+relic_rer_card_sword_name;Sword Card
+relic_rer_card_sword_desc;Increases Melee Damage
+relic_rer_card_tome_name;Tome Card
+relic_rer_card_tome_desc;Increases Critical Chance
+relic_rer_card_violet_name;Violet Card
+relic_rer_card_violet_desc;Increases Discount
+relic_rer_card_yellow_name;Yellow Card
+relic_rer_card_yellow_desc;Increases Coins
 relic_rer_cardsharps_mark_name;Cardsharps Mark
 relic_rer_cardsharps_mark_desc;Once used, gambling will give extra rewards for a short period of time
 relic_rer_carnivorous_plant_name;Carnivorous Plant
@@ -99,8 +102,8 @@ relic_rer_chefs_mark_name;Chefs Mark
 relic_rer_chefs_mark_desc;When used, spawn a random food item
 relic_rer_chili_pepper_name;Chili Pepper
 relic_rer_chili_pepper_desc;Eating food sets nearby enemies on fire
-relic_rer_c4_name;C4
-relic_rer_c4_desc;Next time you attack with a melee this relic self destructs
+relic_rer_claymore_name;C4
+relic_rer_claymore_desc;Next time you attack with a melee this relic self destructs
 relic_rer_crab_claw_name;Crab Claw
 relic_rer_crab_claw_desc;Your first attack in each room deals double damage
 relic_rer_cracked_bottle_name;Cracked Bottle
@@ -125,30 +128,30 @@ relic_rer_dusting_broom_name;Dusting Broom
 relic_rer_dusting_broom_desc;Buying items from the merchant increases discount more than usual
 relic_rer_echoing_vase_name;Echoing Vase
 relic_rer_echoing_vase_desc;Wisps have a chance to duplicate when spawned
-relic_rer_element_bundle_name;Element bundle
-relic_rer_element_bundle_desc;Receive 4 random relics
-relic_rer_black_heart_name;Black Heart
-relic_rer_black_heart_desc;Gain a random protection heart
+relic_rer_elemental_surprise_name;Element bundle
+relic_rer_elemental_surprise_desc;Receive 4 random relics
+relic_rer_empty_heart_name;Black Heart
+relic_rer_empty_heart_desc;Gain a random protection heart
 relic_rer_energy_transporter_name;Energy Transporter
 relic_rer_energy_transporter_desc;Picking up relics recharges your current mark slightly
 relic_rer_explosive_compound_name;Explosive Compound
 relic_rer_explosive_compound_desc;Melee attacks cause an explosion, but melee damage is decreased
 relic_rer_flashbang_name;Flashbang
 relic_rer_flashbang_desc;Increase damage but take a guess on what happens if you get hit
-relic_rer_cradle_tentacle_name;Cradle Tentacle
-relic_rer_cradle_tentacle_desc;The next time you hit a boss, do great damage
-relic_rer_forgotten_rune_name;Forgotten Rune
-relic_rer_forgotten_rune_desc;Every second have a small chance to spawn a wisp
-relic_rer_gloaming_wheel_name;Gloaming Wheel
-relic_rer_gloaming_wheel_desc;Collecting keys has a chance to give you some cash
-relic_rer_infested_spores_name;Infested Spores
-relic_rer_infested_spores_desc;Hitting enemies with your melee weapon has a chance to release some spores
-relic_rer_luminous_geode_name;Luminous Geode
-relic_rer_luminous_geode_desc;The faster you move, the more damage you deal
-relic_rer_noxious_sludge_name;Noxious Sludge
-relic_rer_noxious_sludge_desc;Eating food applies poison to nearby enemies
-relic_rer_overgrown_ivy_name;Overgrown Ivy
-relic_rer_overgrown_ivy_desc;Using a mark has a small chance to refill it instantly
+relic_rer_floor_beast_tentacle_name;Cradle Tentacle
+relic_rer_floor_beast_tentacle_desc;The next time you hit a boss, do great damage
+relic_rer_floor_forgotten_rune_name;Forgotten Rune
+relic_rer_floor_forgotten_rune_desc;Every second have a small chance to spawn a wisp
+relic_rer_floor_gloaming_wheel_name;Gloaming Wheel
+relic_rer_floor_gloaming_wheel_desc;Collecting keys has a chance to give you some cash
+relic_rer_floor_infested_spores_name;Infested Spores
+relic_rer_floor_infested_spores_desc;Hitting enemies with your melee weapon has a chance to release some spores
+relic_rer_floor_luminous_geode_name;Luminous Geode
+relic_rer_floor_luminous_geode_desc;The faster you move, the more damage you deal
+relic_rer_floor_noxious_sludge_name;Noxious Sludge
+relic_rer_floor_noxious_sludge_desc;Eating food applies poison to nearby enemies
+relic_rer_floor_overgrown_ivy_name;Overgrown Ivy
+relic_rer_floor_overgrown_ivy_desc;Using a mark has a small chance to refill it instantly
 relic_rer_flower_crown_name;Flower Crown
 relic_rer_flower_crown_desc;Each floor you complete permanently increases your max health
 relic_rer_flower_pot_name;Flower Pot
@@ -195,8 +198,8 @@ relic_rer_iron_gum_name;Iron Gum
 relic_rer_iron_gum_desc;Increases luck and evasion but eating food decreases a random stat
 relic_rer_jesters_mark_name;Jesters Mark
 relic_rer_jesters_mark_desc;Turns nearby enemies into relics
-relic_rer_kaleidoscope_name;Kaleidoscope
-relic_rer_kaleidoscope_desc;Increases stats greatly but being hit inverts movement controls
+relic_rer_kalediscope_name;Kaleidoscope
+relic_rer_kalediscope_desc;Increases stats greatly but being hit inverts movement controls
 relic_rer_lead_chime_name;Lead chime
 relic_rer_lead_chime_desc;eating food spawns a wisp
 relic_rer_locksmiths_mark_name;Locksmiths Mark
@@ -214,7 +217,7 @@ relic_rer_mask_of_chasity_desc;Loose a heart container, but gaining protection h
 relic_rer_mask_of_diligence_name;Mask Of Diligence
 relic_rer_mask_of_diligence_desc;Loose a heart container, but entering ng+ increases evasion and gives coins
 relic_rer_mask_of_envy_name;Mask Of Envy
-relic_rer_mask_of_envy_desc;Loose a heart container, but picking up tier 3 relics increases a random stat
+relic_rer_mask_of_envy_desc;Loose a heart container, but picking up tier 3 relics increases a random stat 
 relic_rer_mask_of_gluttony_name;Mask Of Gluttony
 relic_rer_mask_of_gluttony_desc;Loose a heart container, but eating food increases a random stat
 relic_rer_mask_of_greed_name;Mask Of Greed
@@ -230,7 +233,7 @@ relic_rer_mask_of_patience_desc;Loose a heart container, but every time you are 
 relic_rer_mask_of_pride_name;Mask Of Pride
 relic_rer_mask_of_pride_desc;Loose a heart container, but defeating bosses increases a random stat greatly
 relic_rer_mask_of_sloth_name;Mask Of Sloth
-relic_rer_mask_of_sloth_desc;Loose a heart container, but entering ng+ increases speed and gives keys
+relic_rer_mask_of_sloth_desc;Loose a heart container, but entering ng+ increases speed and gives keys 
 relic_rer_mask_of_temperance_name;Mask Of Temperance
 relic_rer_mask_of_temperance_desc;Loose a heart container, but eating food when at low health or throwing food away increases crit chance
 relic_rer_mask_of_wrath_name;Mask Of Wrath
@@ -241,12 +244,12 @@ relic_rer_mitochondria_name;Mitochondria
 relic_rer_mitochondria_desc;Gain some speed at the cost of a heart container
 relic_rer_mountainiers_mark_name;Mountainiers Mark
 relic_rer_mountainiers_mark_desc;Use to freeze a nearby enemy for a long time
-relic_rer_musical_note_name;Musical Note
-relic_rer_musical_note_desc;Defeating a boss has a chance to spawn an eternal wisp
+relic_rer_music_note_name;Musical Note
+relic_rer_music_note_desc;Defeating a boss has a chance to spawn an eternal wisp
 relic_rer_odd_mushroom_name;Odd Mushroom
 relic_rer_odd_mushroom_desc;When hit, have a chance to release some gas
-relic_rer_old_boot_name;Old Boot
-relic_rer_old_boot_desc;Massively increases evasion, but mortality increases by 1 every floor
+relic_rer_old_shoe_name;Old Boot
+relic_rer_old_shoe_desc;Massively increases evasion, but mortality increases by 1 every floor
 relic_rer_orb_of_cantrips_name;orb of cantrips
 relic_rer_orb_of_cantrips_desc;attacks have a chance to apply either, fire, freeze, or poison
 relic_rer_peanut_shell_name;peanut shell
@@ -297,8 +300,8 @@ relic_rer_sickly_needle_name;Sickly Needle
 relic_rer_sickly_needle_desc;Gambling will empower your next attack
 relic_rer_silver_bugle_name;Silver Bugle
 relic_rer_silver_bugle_desc;defeating a boss spawns in many wisps
-relic_rer_silver_microphone_name;Silver Microphone
-relic_rer_silver_microphone_desc;Using a mark spawns a wisp
+relic_rer_silver_mic_name;Silver Microphone
+relic_rer_silver_mic_desc;Using a mark spawns a wisp
 relic_rer_skeleton_key_name;Skeleton Key
 relic_rer_skeleton_key_desc;Unlocking locks takes coins instead of keys
 relic_rer_skipping_stone_name;Skipping Stone
@@ -347,8 +350,8 @@ relic_rer_warriors_trophy_name;Warriors Trophy
 relic_rer_warriors_trophy_desc;Increase all stats but all enemies that can will spawn as abberants
 relic_rer_white_flag_name;White Flag
 relic_rer_white_flag_desc;Hitting an enemy increases damage, but killing an enemy or leaving a room resets it
-relic_rer_wooden_spike_name;Wooden Spike
-relic_rer_wooden_spike_desc;Increase all personal stats greatly, but getting hit will decrease your stats
+relic_rer_wooden_stake_name;Wooden Spike
+relic_rer_wooden_stake_desc;Increase all personal stats greatly, but getting hit will decrease your stats
 relic_rer_writing_quill_name;Writing Quill
 relic_rer_writing_quill_desc;swaps primary and secondary damage
 relic_rer_yellow_ball_name;Yellow Ball
